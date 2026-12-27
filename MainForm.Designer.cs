@@ -20,15 +20,15 @@
 
         /// <summary>
         /// 设计器支持所需的方法 - 不要修改
-        /// 使用代码Modifier器修改此方法的内容。
+        /// 使用代码编辑器修改此方法的内容。
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
-            this.ChargerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.Enregistrer sousToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.Fermer le fichierToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.加载ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.另存为ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.关闭文件ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip1 = new System.Windows.Forms.StatusStrip();
             this.toolStripProgressBar1 = new System.Windows.Forms.ToolStripProgressBar();
             this.toolStripStatusLabel1 = new System.Windows.Forms.ToolStripStatusLabel();
@@ -42,7 +42,7 @@
             this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
             this.saveFileDialog1 = new System.Windows.Forms.SaveFileDialog();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.ModifierToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.编辑ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.statusStrip1.SuspendLayout();
             this.panel1.SuspendLayout();
@@ -52,35 +52,35 @@
             // menuStrip1
             // 
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ChargerToolStripMenuItem,
-            this.Enregistrer sousToolStripMenuItem,
-            this.Fermer le fichierToolStripMenuItem});
+            this.加载ToolStripMenuItem,
+            this.另存为ToolStripMenuItem,
+            this.关闭文件ToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(800, 25);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
             // 
-            // ChargerToolStripMenuItem
+            // 加载ToolStripMenuItem
             // 
-            this.ChargerToolStripMenuItem.Name = "ChargerToolStripMenuItem";
-            this.ChargerToolStripMenuItem.Size = new System.Drawing.Size(44, 21);
-            this.ChargerToolStripMenuItem.Text = "Charger";
-            this.ChargerToolStripMenuItem.Click += new System.EventHandler(this.ChargerToolStripMenuItem_Click);
+            this.加载ToolStripMenuItem.Name = "加载ToolStripMenuItem";
+            this.加载ToolStripMenuItem.Size = new System.Drawing.Size(44, 21);
+            this.加载ToolStripMenuItem.Text = "Charger";
+            this.加载ToolStripMenuItem.Click += new System.EventHandler(this.加载ToolStripMenuItem_Click);
             // 
-            // Enregistrer sousToolStripMenuItem
+            // 另存为ToolStripMenuItem
             // 
-            this.Enregistrer sousToolStripMenuItem.Name = "Enregistrer sousToolStripMenuItem";
-            this.Enregistrer sousToolStripMenuItem.Size = new System.Drawing.Size(56, 21);
-            this.Enregistrer sousToolStripMenuItem.Text = "Enregistrer sous";
-            this.Enregistrer sousToolStripMenuItem.Click += new System.EventHandler(this.Enregistrer sousToolStripMenuItem_Click);
+            this.另存为ToolStripMenuItem.Name = "另存为ToolStripMenuItem";
+            this.另存为ToolStripMenuItem.Size = new System.Drawing.Size(56, 21);
+            this.另存为ToolStripMenuItem.Text = "Enregistrer sous";
+            this.另存为ToolStripMenuItem.Click += new System.EventHandler(this.另存为ToolStripMenuItem_Click);
             // 
-            // Fermer le fichierToolStripMenuItem
+            // 关闭文件ToolStripMenuItem
             // 
-            this.Fermer le fichierToolStripMenuItem.Name = "Fermer le fichierToolStripMenuItem";
-            this.Fermer le fichierToolStripMenuItem.Size = new System.Drawing.Size(68, 21);
-            this.Fermer le fichierToolStripMenuItem.Text = "Fermer le fichier";
-            this.Fermer le fichierToolStripMenuItem.Click += new System.EventHandler(this.Fermer le fichierToolStripMenuItem_Click);
+            this.关闭文件ToolStripMenuItem.Name = "关闭文件ToolStripMenuItem";
+            this.关闭文件ToolStripMenuItem.Size = new System.Drawing.Size(68, 21);
+            this.关闭文件ToolStripMenuItem.Text = "Fermer le fichier";
+            this.关闭文件ToolStripMenuItem.Click += new System.EventHandler(this.关闭文件ToolStripMenuItem_Click);
             // 
             // statusStrip1
             // 
@@ -182,16 +182,16 @@
             // contextMenuStrip1
             // 
             this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ModifierToolStripMenuItem});
+            this.编辑ToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
             this.contextMenuStrip1.Size = new System.Drawing.Size(101, 26);
             // 
-            // ModifierToolStripMenuItem
+            // 编辑ToolStripMenuItem
             // 
-            this.ModifierToolStripMenuItem.Name = "ModifierToolStripMenuItem";
-            this.ModifierToolStripMenuItem.Size = new System.Drawing.Size(100, 22);
-            this.ModifierToolStripMenuItem.Text = "Modifier";
-            this.ModifierToolStripMenuItem.Click += new System.EventHandler(this.ModifierToolStripMenuItem_Click);
+            this.编辑ToolStripMenuItem.Name = "编辑ToolStripMenuItem";
+            this.编辑ToolStripMenuItem.Size = new System.Drawing.Size(100, 22);
+            this.编辑ToolStripMenuItem.Text = "Modifier";
+            this.编辑ToolStripMenuItem.Click += new System.EventHandler(this.编辑ToolStripMenuItem_Click);
             // 
             // MainForm
             // 
@@ -221,9 +221,9 @@
         #endregion
 
         private System.Windows.Forms.MenuStrip menuStrip1;
-        private System.Windows.Forms.ToolStripMenuItem ChargerToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem Enregistrer sousToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem Fermer le fichierToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem 加载ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem 另存为ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem 关闭文件ToolStripMenuItem;
         private System.Windows.Forms.StatusStrip statusStrip1;
         private System.Windows.Forms.ToolStripProgressBar toolStripProgressBar1;
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel1;
@@ -237,7 +237,7 @@
         private System.Windows.Forms.OpenFileDialog openFileDialog1;
         private System.Windows.Forms.SaveFileDialog saveFileDialog1;
         private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
-        private System.Windows.Forms.ToolStripMenuItem ModifierToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem 编辑ToolStripMenuItem;
     }
 }
 
